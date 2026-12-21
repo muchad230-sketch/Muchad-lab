@@ -21,9 +21,16 @@ elif [ "$1" = "linux" ]; then
   echo "cd folder = injira muri folder"
   echo "cat file = soma file"
   echo "whoami = uri nde"
+elif [ "$1" = "git" ]; then
+  echo "Git commands:"
+  echo "git status = reba ibyahindutse"
+  echo "git add file = tegura file"
+  echo "git commit -m message = bika"
+  echo "git push = ohereza kuri GitHub"
 else
   echo "Koresha: ./helper dns"
   echo "Koresha: ./helper ports"
   echo "Koresha: ./helper hash"
   echo "Koresha: ./helper linux"
+  echo "Koresha: helper git"
 fi

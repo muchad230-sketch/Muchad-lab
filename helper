@@ -14,8 +14,16 @@ elif [ "$1" = "hash" ]; then
   echo "Hash: ntisubizwa, ikoreshwa kugenzura password"
   echo "Command: echo -n MUCHAD | sha256sum"
   echo "Base64: echo -n MUCHAD | base64"
+elif [ "$1" = "linux" ]; then
+  echo "Linux commands:"
+  echo "pwd = aho uri"
+  echo "ls -la = files zose"
+  echo "cd folder = injira muri folder"
+  echo "cat file = soma file"
+  echo "whoami = uri nde"
 else
   echo "Koresha: ./helper dns"
   echo "Koresha: ./helper ports"
   echo "Koresha: ./helper hash"
+  echo "Koresha: ./helper linux"
 fi

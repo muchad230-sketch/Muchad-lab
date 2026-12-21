@@ -1,0 +1,6 @@
+Lesson 2: DNS
+DNS ihindura izina nka google.com ikaguha IP address
+DNS server yanjye: 8.8.8.8 kuri port 53
+Google IPv4: 142.251.142.206
+IPv6 ni IP ndende ifite inyuguti na :
+Command: nslookup google.com

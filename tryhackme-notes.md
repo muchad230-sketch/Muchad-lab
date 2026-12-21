@@ -28,3 +28,9 @@
 - 200 means OK
 - 404 means page not found
 - 2xx success, 3xx redirect, 4xx client error, 5xx server error
+
+## DNS records
+- A record: name to IPv4
+- AAAA record: name to IPv6
+- MX record: mail server, google.com uses smtp.google.com
+- TXT record: verification and email security, example.com has v=spf1 -all

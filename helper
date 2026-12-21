@@ -1,0 +1,21 @@
+#!/bin/bash
+
+if [ "$1" = "dns" ]; then
+  echo "DNS: ihindura domain name ikayigira IP address"
+  echo "Command: nslookup google.com"
+  echo "Command: dig google.com"
+elif [ "$1" = "ports" ]; then
+  echo "Ports: imiryango services zikoresha"
+  echo "22 = SSH"
+  echo "80 = HTTP"
+  echo "443 = HTTPS"
+  echo "Command: ss -tuln"
+elif [ "$1" = "hash" ]; then
+  echo "Hash: ntisubizwa, ikoreshwa kugenzura password"
+  echo "Command: echo -n MUCHAD | sha256sum"
+  echo "Base64: echo -n MUCHAD | base64"
+else
+  echo "Koresha: ./helper dns"
+  echo "Koresha: ./helper ports"
+  echo "Koresha: ./helper hash"
+fi

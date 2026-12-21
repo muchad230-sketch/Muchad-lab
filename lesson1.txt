@@ -1,0 +1,5 @@
+MUCHAD LAB
+Lesson 1: nmap 127.0.0.1
+1000 closed ports
+Python server kuri 8000 = open port
+Kill server = closed port

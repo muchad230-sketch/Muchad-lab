@@ -34,3 +34,9 @@
 - AAAA record: name to IPv6
 - MX record: mail server, google.com uses smtp.google.com
 - TXT record: verification and email security, example.com has v=spf1 -all
+
+## Ports and services
+- 80 HTTP, 443 HTTPS, 53 DNS, 22 SSH
+- python -m http.server 8000 --bind 127.0.0.1 &
+- curl -I http://127.0.0.1:8000 returned HTTP 200
+- 127.0.0.1 is localhost, my own phone

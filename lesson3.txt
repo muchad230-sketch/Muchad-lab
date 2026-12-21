@@ -1,0 +1,8 @@
+Lesson 3: Ports zizwi
+53 = DNS
+80 = HTTP website isanzwe
+443 = HTTPS website ifunze ifite ingufuri
+22 = SSH terminal
+21 = FTP kohereza dosiye
+25 = SMTP email
+8000 = Python server yanjye muri Lesson 1

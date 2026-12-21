@@ -23,3 +23,8 @@
 - curl -s https://example.com -o page.html
 - grep -i "<title>" page.html
 - Browser reads HTML and renders it as a page
+
+## HTTP status codes
+- 200 means OK
+- 404 means page not found
+- 2xx success, 3xx redirect, 4xx client error, 5xx server error

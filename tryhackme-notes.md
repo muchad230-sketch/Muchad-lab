@@ -40,3 +40,9 @@
 - python -m http.server 8000 --bind 127.0.0.1 &
 - curl -I http://127.0.0.1:8000 returned HTTP 200
 - 127.0.0.1 is localhost, my own phone
+
+## Encoding and hashing
+- echo -n "MUCHAD" | base64 gives TVVDSEFE
+- Base64 can be decoded by anyone, it is not encryption
+- echo -n "MUCHAD" | sha256sum gives a hash
+- Changing MUCHAD to muchad changes the whole hash

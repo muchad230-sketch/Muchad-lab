@@ -13,3 +13,8 @@
 - Server: Vercel
 - Framework: Next.js
 - Security header: strict-transport-security
+
+## Linux flag search
+- find linux-practice -name "flag.txt"
+- grep -R "MUCHAD" linux-practice
+- chmod 600 gives -rw-------, owner only

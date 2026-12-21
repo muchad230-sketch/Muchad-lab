@@ -1,0 +1,15 @@
+# TryHackMe + Termux
+
+## ping tryhackme.com
+- IP: 64.239.123.1
+- 3 packets sent, 3 received, 0% loss
+
+## nslookup tryhackme.com
+- DNS server: 8.8.8.8
+- IPs: 64.239.123.1 and 64.239.109.1
+
+## curl -I https://tryhackme.com
+- HTTP/2 200 means the website works
+- Server: Vercel
+- Framework: Next.js
+- Security header: strict-transport-security

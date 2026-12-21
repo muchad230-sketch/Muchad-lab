@@ -18,3 +18,8 @@
 - find linux-practice -name "flag.txt"
 - grep -R "MUCHAD" linux-practice
 - chmod 600 gives -rw-------, owner only
+
+## How the web works
+- curl -s https://example.com -o page.html
+- grep -i "<title>" page.html
+- Browser reads HTML and renders it as a page
